@@ -1,0 +1,16 @@
+{
+  "name": "done-chime",
+  "description": "A completion chime + desktop notification for Claude Code on Windows.",
+  "owner": {
+    "name": "YOUR_NAME"
+  },
+  "plugins": [
+    {
+      "name": "done-chime",
+      "source": "./plugins/done-chime",
+      "description": "Play a sound and pop a Windows notification each time Claude finishes a turn, so you notice the moment it's done.",
+      "category": "notifications",
+      "tags": ["notification", "sound", "chime", "toast", "windows", "stop-hook"]
+    }
+  ]
+}
