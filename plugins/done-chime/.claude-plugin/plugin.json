@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "Play a sound and pop a Windows notification (signed \"Claude Code\") each time Claude finishes a turn. Notification text follows the system language (English / Simplified Chinese / Traditional Chinese).",
   "author": {
-    "name": "YOUR_NAME"
+    "name": "PapQap"
   },
-  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/done-chime",
-  "repository": "https://github.com/YOUR_GITHUB_USERNAME/done-chime",
+  "homepage": "https://github.com/papqap/done-chime",
+  "repository": "https://github.com/papqap/done-chime",
   "license": "MIT"
 }

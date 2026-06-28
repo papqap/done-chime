@@ -32,13 +32,13 @@
 ## 安裝
 
 ```text
-/plugin marketplace add YOUR_GITHUB_USERNAME/done-chime
+/plugin marketplace add papqap/done-chime
 /plugin install done-chime@done-chime
 ```
 
 然後重新啟動 Claude Code(或開新工作階段)。**Stop** 掛鉤會自動生效——隨便跑完一輪,就能聽到提示音、看到通知。
 
-> 喜歡用選單?執行 `/plugin`,在 **Marketplaces** 分頁裡加入 `YOUR_GITHUB_USERNAME/done-chime`,再到 **Discover** 分頁裝上 **done-chime**。
+> 喜歡用選單?執行 `/plugin`,在 **Marketplaces** 分頁裡加入 `papqap/done-chime`,再到 **Discover** 分頁裝上 **done-chime**。
 
 ## 用法 —— `/done-chime` 指令
 

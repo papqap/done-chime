@@ -32,13 +32,13 @@ You hand a long task to Claude Code, switch to another window, and lose track of
 ## Install
 
 ```text
-/plugin marketplace add YOUR_GITHUB_USERNAME/done-chime
+/plugin marketplace add papqap/done-chime
 /plugin install done-chime@done-chime
 ```
 
 Then restart Claude Code (or start a new session). The **Stop** hook activates automatically — finish any turn and you'll hear the chime and see the toast.
 
-> Prefer a menu? Run `/plugin`, open the **Marketplaces** tab, add `YOUR_GITHUB_USERNAME/done-chime`, then install **done-chime** from the **Discover** tab.
+> Prefer a menu? Run `/plugin`, open the **Marketplaces** tab, add `papqap/done-chime`, then install **done-chime** from the **Discover** tab.
 
 ## Usage — the `/done-chime` command
 
